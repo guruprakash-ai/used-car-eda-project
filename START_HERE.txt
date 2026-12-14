@@ -1,0 +1,11 @@
+START HERE
+
+1. Extract this ZIP file.
+2. Open EDA_Used_Cars.ipynb in Google Colab.
+3. Choose Runtime > Run all.
+4. The notebook installs its packages and downloads the public used-car dataset.
+5. If download fails, upload used_car_listings.csv when asked.
+
+Dataset: Kaggle Used Car Dataset: Ford and Mercedes
+Licence: CC0 1.0 (as stated on the Kaggle dataset page)
+Note: This is UK-market data; prices are in GBP.
